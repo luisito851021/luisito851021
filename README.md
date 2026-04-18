@@ -56,7 +56,6 @@ while (!legacyMigrated) {
 ### 🌱 Currently
 
 - 📚 Graduate school applicant — NTUB Information & Decision Sciences (in-service master's)
-- 🤖 Building LLM-powered tools on Mac Mini M4
 - 📈 Researching active ETF portfolio behavior using machine learning
 
 ---
